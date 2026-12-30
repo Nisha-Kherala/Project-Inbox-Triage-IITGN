@@ -2,6 +2,25 @@
 
 This teaching prototype routes each support message to one of seven bank queues or to HUMAN when it is empty, unfamiliar, uncertain, or below the selected confidence threshold. It compares a keyword router and learned text classifiers using public intent datasets and small field samples. The client, bank, and all business costs are invented for teaching; this is not a production banking system.
 
+## My contribution (Nisha Kherala)
+
+Team project (4 people). My role: Baseline and Operating-Point Owner.
+
+**What I did**
+- Built a keyword router and a TF-IDF + Logistic Regression classifier
+- Tuned confidence thresholds, with a separate one for fraud
+- Reviewed model errors
+
+**Results (validation data, 2,095 messages)**
+- Misroutes: 23.1% to 1.75%
+- 82% of messages routed automatically
+
+**How to run**
+<add the commands, after testing them yourself>
+
+**Limitations**
+Thresholds were tuned on validation data, so results on new messages may differ.
+
 ## Evaluation status and product recommendation
 
 Validation and field reports are committed, but these are not frozen-test results or production evidence. The table below reports the current official-scorer results on the 2,095-message validation split.
